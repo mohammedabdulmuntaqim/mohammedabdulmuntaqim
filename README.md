@@ -1,121 +1,60 @@
-<div align="center">
+<h1 align="center">Hi, I'm Mohammed Abdul Muntaqim 👋</h1>
 
-# Mohammed Abdul Muntaqim
+<p align="center">
+  <b>MERN Stack Developer · Hyderabad, India</b><br/>
+  I build full-stack web apps with React, Node.js, Express and MongoDB.
+</p>
 
-### MERN STACK DEVELOPER
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20work-Full--time-2ea44f?style=for-the-badge" alt="Open to work, full-time" />
+  <img src="https://img.shields.io/badge/Role-MERN%20%7C%20Full--Stack%20%7C%20Backend-101C2C?style=for-the-badge" alt="Roles" />
+</p>
 
-**Building ideas into beautiful, functional web applications.**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-F4E8A3?style=for-the-badge&logo=vercel&logoColor=101c2c)](https://muntaqim-portfolio-gilt.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohammedabdulmuntaqim/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/mohammedabdulmuntaqim)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/muntaqim994)
-[![Medium](https://img.shields.io/badge/Medium-Read_My_Blogs-000000?style=for-the-badge&logo=medium)](https://medium.com/@mohammedabdulmuntaqim)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a **MERN Stack Developer** passionate about creating responsive, user-friendly and full-stack web applications.
-
-- 🚀 Currently building **Velvet Space Connect**
-- 💻 Focused on React.js, Node.js, Express.js and MongoDB
-- 🔐 Interested in authentication, REST APIs and backend development
-- 🌱 Continuously learning and improving my development skills
-- 📍 Hyderabad, India
-- 📧 muntaqim994@gmail.com
+<p align="center">
+  <a href="https://muntaqim-portfolio-one.vercel.app"><img src="https://img.shields.io/badge/Portfolio-View%20Site-F4E8A3?style=for-the-badge&logoColor=101C2C" alt="Portfolio" /></a>
+  <a href="https://muntaqim-portfolio-one.vercel.app/resume/Mohammed-Abdul-Muntaqim-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-101C2C?style=for-the-badge" alt="Resume" /></a>
+  <a href="mailto:muntaqim994@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohammedabdulmuntaqim/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 ---
 
-## ⚡ Technology Stack
+## 🚀 Hiring? Here's the quick version
 
-<div align="center">
+- **Fresher MERN developer** who has taken a real full-stack app from database design to deployment.
+- **B.Tech, AI & Data Science** (2021–2025), Hyderabad.
+- **Looking for:** entry-level MERN, Full-Stack, Backend, Node.js or React.js roles.
+- **Fastest way to reach me:** [muntaqim994@gmail.com](mailto:muntaqim994@gmail.com) or +91 9390657678.
 
-### Frontend
+## 🛠️ Featured project: Velvet Space Connect
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+A full-stack booking platform for event spaces, with guest, owner and admin roles.
 
-### Backend
+- **Live app:** https://velvet-space-connect.vercel.app
+- **Code:** https://github.com/mohammedabdulmuntaqim/velvet-space-connect
+- **What's in it:**
+  - Role-based access for 3 user roles.
+  - Booking conflict checks, re-verified when an owner accepts a request.
+  - Working AI features (Google Gemini), with the output validated before it reaches the UI.
+  - Security basics: rate limiting, Helmet, CORS and secret checks at startup.
+  - Email notifications (Brevo) and image uploads (Cloudinary).
+  - 35 automated backend tests.
 
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+Full case study: https://muntaqim-portfolio-one.vercel.app
 
-### Database
+## 🧰 Tech stack
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-### Tools
+## 📫 Let's talk
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+If you're hiring for a junior MERN or full-stack role, I'd love to hear from you.
 
-</div>
-
----
-
-## 🚀 Featured Project
-
-### 🏡 Velvet Space Connect
-
-**A full-stack property rental and booking marketplace inspired by Airbnb.**
-
-A platform where property owners can list properties and customers can explore and book their preferred stays.
-
-**Key Features**
-
-- Property listing and management
-- Customer and owner role management
-- Authentication and authorization
-- Booking management
-- AI-powered voice navigation
-- Responsive user interface
-
-**Built With:** React.js · Node.js · Express.js · MongoDB · Tailwind CSS
-
-<div align="center">
-
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Project-F4E8A3?style=for-the-badge&logo=vercel&logoColor=101c2c)](https://velvet-space-connect.vercel.app)
-[![Source Code](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/mohammedabdulmuntaqim/velvet-space-connect)
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammedabdulmuntaqim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedabdulmuntaqim&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-**Have an interesting project or opportunity? Let's connect!**
-
-📧 muntaqim994@gmail.com
-
-🌐 [Portfolio](https://muntaqim-portfolio-gilt.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohammedabdulmuntaqim/) · [X](https://x.com/muntaqim994) · [Medium](https://medium.com/@mohammedabdulmuntaqim)
-
----
-
-*Building. Learning. Improving. One commit at a time.*
-
-</div>
+📧 [muntaqim994@gmail.com](mailto:muntaqim994@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammedabdulmuntaqim/) · 🐦 [X](https://x.com/muntaqim994) · ✍️ [Medium](https://medium.com/@mohammedabdulmuntaqim)
